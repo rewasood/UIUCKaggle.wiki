@@ -6,4 +6,4 @@ Let's use this page to crowdsource answers to questions related to the "Getting 
 
 **Question:** How do I get Python to read the train.csv file on Windows?
 
-> **Answer:** Use a line of code like this: `test_file = open('C:\\Users\\David Varodayan\\Documents\\Kaggle\\Titanic\\csv\\test.csv', 'rb')`
+> **Answer:** Use a line of code like this: `test_file=open('C:\\Users\\User\\Documents\\Kaggle\\Titanic\\csv\\test.csv', 'rb')`
