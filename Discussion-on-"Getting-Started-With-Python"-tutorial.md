@@ -1,7 +1,9 @@
 Let's use this page to crowdsource answers to questions related to the "Getting Started With Python" tutorial located at [https://www.kaggle.com/c/titanic/details/getting-started-with-python](https://www.kaggle.com/c/titanic/details/getting-started-with-python)
 
 **Question:** How do I install and run Python on Windows?
-**Answer:** Download the Anaconda Python distribution from [http://continuum.io/downloads](http://continuum.io/downloads) and install it. Then run the newly installed application called Spyder. Spyder is user-interface for Python that looks a lot like Rstudio or Matlab. It has console window where you can enter code line-by-line of code and see output. Even better, you can paste multiple lines of codes in the editor window and run all lines of codes by pressing F5 (or the green play button).
 
-**Question:** How do I install and run Python on Windows?
-**Answer:**
+> **Answer:** Download the Anaconda Python 2.7 distribution from [http://continuum.io/downloads](http://continuum.io/downloads) and install it. Then run the newly installed application called Spyder. Spyder is user-interface for Python that looks a lot like Rstudio or Matlab. It has console window where you can enter code line-by-line of code and see output. Even better, you can paste multiple lines of codes in the editor window and run all lines of codes by pressing F5 (or the green play button).
+
+**Question:** How do I get Python to read the train.csv file on Windows?
+
+> **Answer:** Use a line of code like this: test_file = open('C:\\Users\\David Varodayan\\Documents\\Kaggle\\Titanic\\csv\\test.csv', 'rb')
