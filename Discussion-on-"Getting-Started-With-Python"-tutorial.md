@@ -2,9 +2,7 @@ Let's use this page to crowdsource answers to questions related to the "Getting 
 
 **Question:** An example of reading file on Mac.
 
-> **Answer:** csv_file_object = csv.reader(open('/Users/Username/Documents/Kaggle/Titanic/train.csv', 'rb')) 
-
-To type a capital letter in Python on Mac, use shift, when caps lock does not work.
+> **Answer:** csv_file_object = csv.reader(open('/Users/Username/Documents/Kaggle/Titanic/train.csv', 'rb'))   To type a capital letter in Python on Mac, use shift, when caps lock does not work.
 
 **Question:** How do I install and run Python on Windows?
 
