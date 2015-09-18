@@ -1,4 +1,5 @@
 Let's use this page to crowdsource answers to questions related to the "Getting Started With Python" tutorial located at [https://www.kaggle.com/c/titanic/details/getting-started-with-python](https://www.kaggle.com/c/titanic/details/getting-started-with-python)
+
 **Question:** An example of reading file on Mac.
 > **Answer:** csv_file_object = csv.reader(open('/Users/Username/Documents/Kaggle/Titanic/train.csv', 'rb')) 
         To type a capital letter in Python on Mac, use shift, when caps lock does not work.
