@@ -7,3 +7,7 @@ Let's use this page to crowdsource answers to questions related to the "Getting 
 **Question:** How do I get Python to read the train.csv file on Windows?
 
 > **Answer:** Use a line of code like this: `test_file=open('C:\\Users\\User\\Documents\\Kaggle\\Titanic\\csv\\test.csv', 'rb')`
+
+**Question:** What does `.astype(np.float)` do?
+
+> **Answer:** It converts data (that may be represented as a string or an integer) into a real number.
