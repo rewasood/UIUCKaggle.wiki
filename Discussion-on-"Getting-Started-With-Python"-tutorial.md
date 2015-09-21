@@ -1,8 +1,8 @@
 Let's use this page to crowdsource answers to questions related to the "Getting Started With Python" tutorial located at [https://www.kaggle.com/c/titanic/details/getting-started-with-python](https://www.kaggle.com/c/titanic/details/getting-started-with-python)
 
-**Question:** An illustration of "data[ data[0::,9].astype(np.float) >= fare_ceiling, 9 ] = fare_ceiling - 1.0".
+**Question:** An illustration of `data[ data[0::,9].astype(np.float) >= fare_ceiling, 9 ] = fare_ceiling - 1.0`.
 
-> **Answer:** Change every string in the ninth column into number and compare it with the fare ceiling value, 40. Find all the rows in the ninth column that have values larger than or equal to 40, and replace it with "fare_ceiling - 1.0". (Sorry I did not take complete notes on this question, so feel free to correct me. Thanks!)
+> **Answer:** Change every string in the ninth column into number and compare it with the fare ceiling value, 40. Find all the rows in the ninth column that have values larger than or equal to 40, and replace it with `fare_ceiling - 1.0`. (Sorry I did not take complete notes on this question, so feel free to correct me. Thanks!)
 
 **Question:** What does "rb" or "wb" mean?
 
